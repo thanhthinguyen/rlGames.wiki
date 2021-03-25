@@ -1,2 +1,3 @@
 Welcome to the rlGames wiki!
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/syOJn_aCpes)
+
+[![Video demo for Deep RL with heuristic rule](https://github.com/thanhthinguyen/rlGames/blob/main/Interface_image.jpg)](https://youtu.be/syOJn_aCpes)
